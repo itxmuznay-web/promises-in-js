@@ -39,8 +39,20 @@
       weatherAPI
       .then((data)=>{
         console.log(data);
-      });
+      })
+      .catch((err))=>{
+        console.log("catch");
+        console.log(err)
+      }
       
+        const student={
+            name:"Muznay",
+            class:"A",
+        }
+        console.log(student);
+        const res= JSON.stringify(student);
+        console.log(res);
+        console.log(JSON.parse(res));
     </script>
   </body>
 </html>
